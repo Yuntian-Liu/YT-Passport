@@ -1,0 +1,63 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# ===== Node =====
+node_modules/
+dist/
+.vite/
+*.local
+
+# ===== Tests and builds =====
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== Environment and secrets =====
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+id_rsa
+id_ed25519
+secrets/
+credentials/
+
+# ===== Runtime data =====
+data/
+backups/
+cache/
+downloads/
+tmp/
+.devlogs/
+
+# ===== Private development process documents =====
+CONTEXT.md
+DEVELOPMENT.md
+ABOUT_ME.md
+AGENTS.md
+RELEASE_SOP.md
+SERVER_OPS.md
+MIGRATION.md
+MIGRATION_RUNBOOK.md
+BILLING.md
+MEMBERSHIP.md
+EASTEREGGS.md
